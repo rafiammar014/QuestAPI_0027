@@ -42,17 +42,22 @@ class DetailViewModel(
                 StatusUIDetail.Error
             } catch (e: HttpException) {
                 StatusUIDetail.Error
+            } catch (e: Exception) {
+                StatusUIDetail.Error
             }
         }
     }
 
     suspend fun hapusSatuSiswa() {
-        val resp: Response<Void> = repositoryDataSiswa.hapusSatuSiswa(idSiswa)
-
-        if (resp.isSuccessful) {
-            println("Sukses Hapus Data : ${resp.message()}")
-        } else {
-            println("Gagal Hapus Data : ${resp.errorBody()}")
+        try {
+            val resp: Response<Void> = repositoryDataSiswa.hapusSatuSiswa(idSiswa)
+            if (resp.isSuccessful) {
+                println("Sukses Hapus Data : ${resp.message()}")
+            } else {
+                println("Gagal Hapus Data : ${resp.errorBody()}")
+            }
+        } catch (e: Exception) {
+            println("Error Hapus Data : ${e.message}")
         }
     }
 }
