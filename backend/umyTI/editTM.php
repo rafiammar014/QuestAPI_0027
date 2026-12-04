@@ -14,16 +14,13 @@
 
 		$query = mysqli_query($conn,"UPDATE teman SET nama = '".$nama."' ,alamat = '".$alamat."' ,telpon = '".$telpon."' WHERE id = '".$id."'");
 
-			if(mysqli_affected_rows($conn) > 0){
+			if ($query && mysqli_affected_rows($conn) >= 0) {
 				header('Content-Type: application/json');
         			echo json_encode(['message' => 'Data berhasil di-update']);
     			} else {
        				header('HTTP/1.1 404 Not Found');
         			echo json_encode(['error' => 'Data tidak ditemukan']);
 			}
-
-        	// Close the statement
-       		 $query->close();
 		}else {
         		// Jika decoding JSON gagal, return 400 Bad Request error
         		header('HTTP/1.1 400 Bad Request');
@@ -35,4 +32,5 @@
     		header('HTTP/1.1 400 Bad Request');
     		echo json_encode(['error' => 'Invalid ID']);
 	}
+	mysqli_close($conn);
 ?>
