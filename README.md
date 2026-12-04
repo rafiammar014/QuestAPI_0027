@@ -54,39 +54,39 @@ Aplikasi Android berbasis **Jetpack Compose** + **Retrofit** + **Kotlinx Seriali
 ### 1. Read List — Halaman Utama (`HomeScreen`)
 Menampilkan daftar siswa yang diambil dari server MySQL.
 
-<img src="docs/screenshots/01_home_list.png" alt="Halaman Utama Daftar Siswa" width="320" />
+![Halaman Utama Daftar Siswa](docs/screenshots/01_home_list.png)
 
 ### 2. Create — Tambah Data Siswa (`EntrySiswaScreen`)
 Mengisi form nama, alamat, dan nomor telepon siswa baru lalu menekan **Submit**.
 
-<img src="docs/screenshots/02_tambah_siswa.png" alt="Form Tambah Data Siswa" width="320" />
+![Form Tambah Data Siswa](docs/screenshots/02_tambah_siswa.png)
 
 ### 3. Hasil Create — Data Baru Muncul di Home
 Setelah disimpan ke MySQL, data siswa baru (`Andi Pratama`) langsung tampil di daftar siswa.
 
-<img src="docs/screenshots/03_home_setelah_tambah.png" alt="Daftar Siswa Setelah Tambah Data" width="320" />
+![Daftar Siswa Setelah Tambah Data](docs/screenshots/03_home_setelah_tambah.png)
 
 ### 4. Read Detail — Halaman Detail Siswa (`DetailsSiswaScreen`)
 Mengetuk salah satu kartu siswa akan membuka halaman detail dengan tombol **Edit** (FAB) dan **Hapus**.
 
-<img src="docs/screenshots/04_detail_siswa.png" alt="Halaman Detail Siswa" width="320" />
+![Halaman Detail Siswa](docs/screenshots/04_detail_siswa.png)
 
 ### 5. Update — Edit Data Siswa (`EditSiswaScreen`)
 Form edit otomatis terisi dengan data lama, lalu pengguna mengubah alamat dan menekan **Submit**.
 
-<img src="docs/screenshots/05_edit_siswa.png" alt="Form Edit Data Siswa" width="320" />
+![Form Edit Data Siswa](docs/screenshots/05_edit_siswa.png)
 
 ### 6. Hasil Update — Data Diperbarui di Home
 Perubahan alamat siswa (`Jl. Malioboro No. 10, Yogyakarta`) tersimpan dan tampil pada daftar siswa.
 
-<img src="docs/screenshots/06_home_setelah_edit.png" alt="Daftar Siswa Setelah Edit Data" width="320" />
+![Daftar Siswa Setelah Edit Data](docs/screenshots/06_home_setelah_edit.png)
 
 ### 7. Delete — Dialog Konfirmasi Hapus (`DeleteConfirmationDialog`)
 Menekan tombol **Hapus** pada halaman detail memunculkan dialog konfirmasi sebelum data dihapus.
 
-<img src="docs/screenshots/07_konfirmasi_hapus.png" alt="Dialog Konfirmasi Hapus Siswa" width="320" />
+![Dialog Konfirmasi Hapus Siswa](docs/screenshots/07_konfirmasi_hapus.png)
 
 ### 8. Hasil Delete — Data Terhapus dari Daftar
 Setelah memilih **Ya**, data terhapus dari database dan daftar siswa kembali diperbarui.
 
-<img src="docs/screenshots/08_home_setelah_hapus.png" alt="Daftar Siswa Setelah Hapus Data" width="320" />
+![Daftar Siswa Setelah Hapus Data](docs/screenshots/08_home_setelah_hapus.png)
